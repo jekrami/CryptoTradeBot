@@ -1,0 +1,30 @@
+# Crypto Trading Bot Dependencies
+# Created: 2026-02-07
+# Writer: J.Ekrami, Co-writer: Gemini AI
+# Version: 1.0
+
+# Core Dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Technical Analysis
+pandas-ta>=0.3.14b
+ta-lib>=0.4.28
+
+# Configuration & Validation
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# News & RSS Feeds
+feedparser>=6.0.10
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# AI Model Integration
+ollama>=0.1.0
+
+# Utilities
+colorama>=0.4.6
+tabulate>=0.9.0
